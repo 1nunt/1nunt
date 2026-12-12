@@ -1,16 +1,32 @@
-## Hi there 👋
+<div align="center">
+  <img src="assets/wired.svg" width="100%" alt="1nunt — Wired terminal, connection established" />
+  <br/>
+  <sub>NODE 01 // PERSONAL ARCHIVE // SIGNAL ONLINE</sub>
+</div>
 
-<!--
-**1nunt/1nunt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+root@wired:~$ whoami
+> 1nunt
+root@wired:~$ ls /interests
+> systems   interfaces   software   experiments
+root@wired:~$ status
+> connected.
+```
 
-Here are some ideas to get you started:
+### 01 / directory
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Node | Repository |
+| :--- | :--- |
+| `0x01` | [LainOS-Windows](https://github.com/1nunt/LainOS-Windows) |
+| `0x02` | [roxy-soulseek](https://github.com/1nunt/roxy-soulseek) |
+| `0x03` | [cleandiscord](https://github.com/1nunt/cleandiscord) |
+| `0x04` | [1nunt-site](https://github.com/1nunt/1nunt-site) |
+
+### 02 / network activity
+
+[View contribution history →](https://github.com/1nunt?tab=overview)
+
+---
+<div align="center">
+<sub>THE SIGNAL REMAINS. // 1NUNT</sub>
+</div>
