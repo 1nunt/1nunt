@@ -15,7 +15,7 @@
 ### 02 // NETWORK ACTIVITY
 
 <div align="center">
-<a href="https://github.com/1nunt?tab=overview"><img width="100%" src="https://streak-stats.demolab.com/?user=1nunt&amp;background=101612&amp;border=43564a&amp;stroke=43564a&amp;ring=839989&amp;fire=a6bca5&amp;currStreakNum=d7e2d2&amp;sideNums=d7e2d2&amp;currStreakLabel=a6bca5&amp;sideLabels=839989&amp;dates=839989&amp;card_width=850" alt="GitHub contribution streak and total contributions" /></a>
+<a href="https://github.com/1nunt?tab=overview"><img width="100%" src="https://streak-stats.demolab.com/?user=1nunt&amp;background=000000&amp;border=3b3b3b&amp;stroke=3b3b3b&amp;ring=989898&amp;fire=bcbcbc&amp;currStreakNum=ededed&amp;sideNums=ededed&amp;currStreakLabel=bcbcbc&amp;sideLabels=989898&amp;dates=989898&amp;card_width=850" alt="GitHub contribution streak and total contributions" /></a>
 </div>
 
 ### 03 // NODE DIRECTORY
