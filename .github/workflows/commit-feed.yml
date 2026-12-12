@@ -1,0 +1,26 @@
+name: Refresh Wired commit feed
+on:
+  schedule:
+    - cron: '17 7 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: wired-commit-feed
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate feed
+        run: python3 scripts/commit_feed.py
+      - name: Publish if changed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/commit-feed.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh Wired commit feed'
+          git push
